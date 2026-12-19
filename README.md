@@ -8,6 +8,12 @@
 
 The chart uses the saved result of `lesiones_h['COMUNA'].value_counts()` in the [injury ETL notebook](1.%20ETL%20Lesiones.ipynb). It shows the five highest counts among named boroughs. The project uses the injury and fatal crash data published by [Buenos Aires Data](https://data.buenosaires.gob.ar/dataset/victimas-siniestros-viales).
 
+## Deliverable, result and practical use
+
+- **Deliverable.** A Power BI report for exploring road safety indicators and Python notebooks that show how the incident and victim tables were prepared.
+- **Result in the data.** The injury incidents table had 2,526 records in Comuna 1 and 1,908 in Comuna 15. This gives a starting point for deeper review of the places with the most recorded incidents.
+- **Practical use.** A city mobility analyst could start by mapping locations and reviewing road types in those boroughs. To decide where an intervention is warranted, the analyst could combine those counts with injury severity and traffic exposure.
+
 ## Follow the work
 
 1. [Injury ETL](1.%20ETL%20Lesiones.ipynb) and [fatal crash ETL](2.%20ETL%20Homicidios.ipynb) clean the source worksheets and prepare the incidents and victims tables.

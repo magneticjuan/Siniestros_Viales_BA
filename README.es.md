@@ -8,6 +8,12 @@
 
 La gráfica usa el resultado guardado de `lesiones_h['COMUNA'].value_counts()` en el [notebook de limpieza de lesiones](1.%20ETL%20Lesiones.ipynb). Se muestran las cinco comunas identificadas con más registros. El proyecto usa las bases de lesiones y siniestros fatales publicadas en [Buenos Aires Data](https://data.buenosaires.gob.ar/dataset/victimas-siniestros-viales).
 
+## Entregable, resultado y aplicación
+
+- **Entregable.** Un informe en Power BI para explorar indicadores de seguridad vial y notebooks en Python que muestran cómo se prepararon las tablas de hechos y víctimas.
+- **Resultado del análisis.** La tabla de hechos con lesiones tenía 2.526 registros en la Comuna 1 y 1.908 en la Comuna 15. Es un punto de partida para revisar con más detalle las zonas con mayor número de registros.
+- **Aplicación.** Un analista de movilidad podría ubicar los hechos en un mapa y revisar los tipos de vía en esas comunas. Para decidir dónde conviene intervenir, podría combinar los conteos con la gravedad de las lesiones y el volumen de tránsito.
+
 ## Recorrido por el proyecto
 
 1. Los notebooks de [lesiones](1.%20ETL%20Lesiones.ipynb) y [siniestros fatales](2.%20ETL%20Homicidios.ipynb) limpian las hojas de origen y preparan las tablas de hechos y víctimas.
